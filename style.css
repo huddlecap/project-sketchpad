@@ -1,0 +1,45 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+}
+
+.grid-container{
+    display:flex;
+    flex-wrap: wrap;
+    width:800px;
+    height:800px;
+
+}
+
+.grid-item {
+    background-color: #c5b4c5;
+    flex: 1 0 calc(100% / 60);
+    box-sizing: border-box;
+    border: 1px solid #fff;
+    aspect-ratio:  1/1;
+
+}
+
+.container {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color:#0aa4ec;
+    color:white;
+    border-radius:5px;
+    border:none;
+}
+
